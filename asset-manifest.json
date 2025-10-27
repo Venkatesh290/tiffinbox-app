@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tiffinbox-app/static/css/main.b75fa7c6.css",
+    "main.js": "/tiffinbox-app/static/js/main.d52910de.js",
+    "static/js/453.4b1ac5de.chunk.js": "/tiffinbox-app/static/js/453.4b1ac5de.chunk.js",
+    "index.html": "/tiffinbox-app/index.html",
+    "main.b75fa7c6.css.map": "/tiffinbox-app/static/css/main.b75fa7c6.css.map",
+    "main.d52910de.js.map": "/tiffinbox-app/static/js/main.d52910de.js.map",
+    "453.4b1ac5de.chunk.js.map": "/tiffinbox-app/static/js/453.4b1ac5de.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b75fa7c6.css",
+    "static/js/main.d52910de.js"
+  ]
+}
